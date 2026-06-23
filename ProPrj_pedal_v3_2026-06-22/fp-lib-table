@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ProPrj_ped-easyedapro")(type "KiCad")(uri "${KIPRJMOD}/ProPrj_ped-easyedapro.pretty")(options "")(descr ""))
+)

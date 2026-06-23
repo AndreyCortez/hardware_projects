@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# KiCad
+*-backups/
+*.lck
+fp-info-cache
+*.kicad_prl
+
+# Environment & secrets
+.env
+config.yaml
+
+# OS
+.DS_Store
+Thumbs.db
